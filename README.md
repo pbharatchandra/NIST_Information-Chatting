@@ -1,4 +1,4 @@
-# 🎓 NIST College Chat
+# 🎓 NIST ChatBot
 
 A full-stack real-time chat application for NIST College with authentication, notifications, and role-based dashboards.
 
@@ -13,6 +13,10 @@ A full-stack real-time chat application for NIST College with authentication, no
 | **Role Dashboards** | Student, Faculty, Alumni, and Admin portals |
 | **Status Tracking** | Online/offline user status |
 | **Message History** | Persistent PostgreSQL storage |
+## 📸 Images
+<img width="800" height="450" alt="Screenshot 2025-12-07 192105" src="https://github.com/user-attachments/assets/82079de5-8429-40e9-be75-dbf5bfa751c5" />
+<img width="800" height="450" alt="Screenshot 2025-12-08 070340" src="https://github.com/user-attachments/assets/e0811a64-d220-4a01-8bbe-95fb67bef76d" />
+
 
 ## 🚀 Quick Start
 
